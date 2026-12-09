@@ -34,7 +34,7 @@ const seoTopics = [
       <p class="font-display text-xl md:text-2xl text-deep-blue/75 mb-4 max-w-2xl">{{ t('cameras.pageHeading') }}</p>
       <p class="text-ink-soft max-w-lg mb-14 leading-relaxed">{{ t('cameras.pageLead') }}</p>
 
-      <div class="grid gap-6" :class="cameras.length === 2 ? 'md:grid-cols-2' : 'md:grid-cols-3'">
+      <div class="grid gap-6 md:grid-cols-2">
         <LiveCameraCard
           v-for="(camera, i) in cameras"
           :key="camera.id"
