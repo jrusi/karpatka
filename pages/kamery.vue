@@ -14,7 +14,7 @@ useSeoMeta({
 // Set `hidden: true` to take a camera off the page without deleting its config.
 const allCameras = [
   { id: 'cam1', streamUrl: 'https://stream1.wyciag-karpacz.pl/video.m3u8' },
-  { id: 'cam2', streamUrl: 'https://stream1.wyciag-karpacz.pl/2/video.m3u8', hidden: true },
+  { id: 'cam2', streamUrl: 'https://stream1.wyciag-karpacz.pl/2/video.m3u8' },
   { id: 'cam3', streamUrl: 'https://stream2.wyciag-karpacz.pl/3/video.m3u8' },
 ]
 const cameras = allCameras.filter(camera => !camera.hidden)
