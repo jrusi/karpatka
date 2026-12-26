@@ -62,7 +62,7 @@ onUnmounted(() => {
         </div>
         <div class="grid grid-cols-2 md:grid-cols-[1fr_1fr_1fr_auto] gap-6 tabular-nums">
           <div>
-            <div class="board-digit text-2xl md:text-3xl font-medium">0<span class="text-base">cm</span></div>
+            <div class="board-digit text-2xl md:text-3xl font-medium">0<span class="text-base">35cm</span></div>
             <div class="text-ink-soft text-[11px] uppercase tracking-wider mt-1">{{ t('hero.snow') }}</div>
           </div>
           <div>
