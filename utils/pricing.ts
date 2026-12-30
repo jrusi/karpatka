@@ -1,7 +1,7 @@
 // Prices in PLN — the single source for every language. Row names live in
 // i18n/locales/<code>.json (pricing.rows.<id>, school.rentalItems.<id>,
 // school.lessonPeople.<people>); format with usePrice().
-export const seasonYears = '2025/2026'
+export const seasonYears = '2026/2027'
 
 export const pricingRows = [
   { id: 'hour1', normal: 55, reduced: 50 },
@@ -22,11 +22,11 @@ export const rentalRows = [
 export const lessonRows = [
   { people: 1, price: 130 },
   { people: 2, price: 210 },
-  { people: 3, price: 260 },
-  { people: 4, price: 320 },
+  { people: 3, price: 290 },
+  { people: 4, price: 370 },
 ]
 
-export const lessonExtraPerson = 60
+export const lessonExtraPerson = 80
 
 export const cardDeposit = 10
 
